@@ -1,12 +1,10 @@
-import PostsList from './components/PostsList'
+import React from 'react'
+import Counter from './components/Counter'
 
-function App() {
+export default function App() {
   return (
-    <div className="max-w-xl mx-auto mt-10">
-      <h1 className="text-3xl font-bold mb-6 text-center">Like/Dislike App</h1>
-      <PostsList />
+    <div>
+      <Counter />
     </div>
   )
 }
-
-export default App
